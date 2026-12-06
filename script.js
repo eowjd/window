@@ -604,8 +604,8 @@
   canvas.addEventListener("webglcontextrestored", initialize);
 
   async function loadArtwork() {
-    if (windowScene) image.src = "assets/window-frame.jpg";
-    else image.src = pianoScene ? "assets/early-summer-wide.jpg" : "assets/quartet-wide.jpg";
+    if (windowScene) image.src = "window-frame.jpg";
+    if (seasonalImage) seasonalImage.src = snowScene ? "snow-stages.jpg" : "assets/seasons.jpg";
     if (seasonalImage) seasonalImage.src = snowScene ? "assets/snow-stages.jpg" : "assets/seasons.jpg";
     await Promise.all([
       image.decode(),
