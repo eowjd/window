@@ -605,8 +605,8 @@
 
   async function loadArtwork() {
     if (windowScene) image.src = "window-frame.jpg";
+    else image.src = pianoScene ? "assets/early-summer-wide.jpg" : "assets/quartet-wide.jpg";
     if (seasonalImage) seasonalImage.src = snowScene ? "snow-stages.jpg" : "assets/seasons.jpg";
-    if (seasonalImage) seasonalImage.src = snowScene ? "assets/snow-stages.jpg" : "assets/seasons.jpg";
     await Promise.all([
       image.decode(),
       seasonalImage?.decode().catch(() => console.warn("The seasonal landscape could not be loaded.")),
